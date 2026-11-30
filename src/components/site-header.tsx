@@ -53,7 +53,7 @@ export async function SiteHeader() {
         >
           {site.logo ? <img alt="" className="h-9 w-auto" src={site.logo} /> : null}
           <span className="truncate">
-            Café <em className="text-brand">La Esquina</em>
+            Café <em className="text-brand">el Callejón</em>
           </span>
         </Link>
         <nav className="hidden items-center gap-1 md:flex">{items}</nav>

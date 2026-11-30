@@ -125,7 +125,7 @@ export default function Home() {
             El café de siempre, <em className="text-brand">hecho con calma.</em>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-stone-200">
-            Café de tostador local, bollería del día y una mesa libre para ti en la esquina de tu calle.
+            Café de tostador local, bollería del día y una mesa libre para ti en el callejón de siempre.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a className={btnPrimary} href="#carta">
@@ -330,7 +330,7 @@ export default function Home() {
           <div className="flex flex-col justify-center">
             <p className="text-sm tracking-[0.25em] text-brand uppercase">Visítanos</p>
             <h2 className="mt-4 font-display text-4xl font-light leading-tight text-stone-50 sm:text-5xl">
-              Te esperamos en <em className="text-brand">la esquina.</em>
+              Te esperamos en <em className="text-brand">el callejón.</em>
             </h2>
             <dl className="mt-8 divide-y divide-white/10 border-y border-white/10">
               {horario.map((h) => (

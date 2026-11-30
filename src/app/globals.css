@@ -1,6 +1,6 @@
 @import 'tailwindcss';
 
-/* Café La Esquina: casi negro cálido (stone-950) con acento champán. */
+/* Café el Callejón: casi negro cálido (stone-950) con acento champán. */
 @theme {
   --color-brand: oklch(0.86 0.065 88);
   --color-accent: oklch(0.72 0.1 68);
