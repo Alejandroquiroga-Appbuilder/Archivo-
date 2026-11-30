@@ -11,7 +11,7 @@ export function SiteFooter() {
         <div className="min-w-0">
           {site.logo ? <img alt="" className="mb-3 h-9 w-auto" src={site.logo} /> : null}
           <p className="font-display text-3xl font-light text-stone-50">
-            Café <em className="text-brand">el Callejón</em>
+            Café <em className="text-brand">del barrio</em>
           </p>
           <p className="mt-3 max-w-xs leading-6">Café de tostador local y repostería casera, a la vuelta de tu casa.</p>
         </div>

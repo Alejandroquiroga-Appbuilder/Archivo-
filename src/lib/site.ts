@@ -1,6 +1,6 @@
 // The app's name and header links, in one place: the header, the footer and every page title read them.
 export const site = {
-  name: 'Café el Callejón',
+  name: 'Café del barrio',
   description: 'Cafetería de barrio con café de tostador local, repostería casera, desayunos y menú del día. Abierto de lunes a sábado.',
   /** The logo image's URL (the user's file): the header, the footer and the browser icon show it. Empty: the name alone. */
   logo: '',
